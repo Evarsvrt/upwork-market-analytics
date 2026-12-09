@@ -1,0 +1,871 @@
+﻿title,posted_when,freshness,budget_type,rate_min,rate_max,experience_level,duration,workload,client_country,client_hire_rate,member_since,client_tenure,proposals_count,interviewing_count,last_viewed,skills,domain,summary
+Full Stack Developer,Posted 2 days ago,2–3 дні тому,Hourly,16.0,50.0,Expert,3 to 6 months,Less than 30 hrs/week,United Kingdom,0.0,"Dec 4, 2026",Новий (2026),50+,0,yesterday,"React, TypeScript, Node.js, PostgreSQL",Full-Stack / Web,"We are looking for a Full Stack Developer to work with our existing team, this isn't a greenfield thing. The product is already live, mostly React and TypeScript on the front and Node.js on the back with Postgres underneath, and there's a backlog that keeps growing faster than we can clear it. Typical tickets are UI changes, a new API endpoint here and there, some database changes, and a fair amount of tracking down bugs that only show up in production. Everything goes through pull requests and code review in our repo, so you'll need to be comfortable working that way and picking up conventions that already exist rather than rewriting things your own way. Not sure yet whether this is a few hours a week or closer to full time, it depends partly on how the first few tickets go and partly on your availability, so tell us what you can realistically commit to. Start your proposal with the last feature you shipped end to end and what your part in it was."
+Senior Data Engineer worked on Data-de-Identification and OTS,Posted 2 days ago,2–3 дні тому,Hourly,30.0,50.0,Expert,3 to 6 months,30+ hrs/week,Australia,50.0,"Dec 4, 2026",Новий (2026),50+,5,yesterday,"Python, Machine Learning, AWS, ETL / Data Pipelines, Apache Spark, Data De-identification",Data Engineering,"I have a dataset that needs preparing for machine learning, and part of that is taking personal identifiers out before anyone on the model side touches it. I've seen this done badly before, where somebody masks the names and thinks the job is done, so I want a senior data engineer who has actually done de-identification work and can talk through what is safe and what isn't. It's an ETL job at its core, read the source data, transform it, write a clean output in a schema we agree on. Depending on how big the data is we may need Spark on AWS, or it might just be a normal Python pipeline, I honestly don't know until we look at the volume.
+
+Requirements
+- real ETL pipeline experience, ideally on AWS
+- de-identification or anonymisation work, with notes on what you changed and how
+- comfortable with big data tools if the size needs them
+
+Where the data comes from and what it can be used for I'll confirm once we talk. Tell me the biggest dataset you've processed so far."
+Full-Stack Mobile Application Developer (Flutter / Node.js / Firebase),Posted 2 days ago,2–3 дні тому,Hourly,20.0,40.0,Expert,3 to 6 months,Less than 30 hrs/week,United States,0.0,"Feb 3, 2026",Новий (2026),50+,0,yesterday,"Node.js, Flutter, Firebase",Mobile,"We are seeking a skilled Full-Stack Mobile Application Developer to design, develop, and maintain modern mobile applications and business software solutions. The ideal candidate should have strong experience in Flutter, Node.js, Firebase, and database management.
+The developer will be responsible for building scalable applications that support business operations, improve customer experiences, and automate business processes."
+Mobile App Developer – Custom Field Service & Employee App with Existing ERP and OpenAI Integration,Posted 2 days ago,2–3 дні тому,Fixed,,,Expert,Not specified,Not specified,Germany,62.0,"May 20, 2018",З досвідом (до 2026),50+,0,3 minutes ago,"PWA, REST / APIs, Flutter, React Native, iOS, Android, OpenAI, Voice AI, ERP / CRM, System Architecture",Mobile,"## About Us
+
+We are a German landscaping, construction and winter maintenance company with seven operational field service teams.
+
+We already have our own web-based ERP system called GrünERP, which includes an existing OpenAI integration.
+
+We are looking for an experienced developer or development team to build a fully integrated mobile employee application.
+
+The application should digitize our daily operations, reduce administrative work, improve construction site documentation and optimize communication between management, office staff and field service teams.
+
+We are interested in long-term cooperation and further development of our digital infrastructure.
+
+## Application and Selection Process – Please Read Before Applying
+
+At this stage, our primary objective is to understand the estimated development costs of this project.
+
+We are currently collecting and comparing proposals from multiple developers and development teams before making a decision.
+
+As a first step, please review the complete project description and provide the following information in writing:
+
+- Estimated total development cost for the complete project.
+- Estimated cost for the first functional prototype (MVP).
+- Breakdown of costs by development phase and milestone.
+- Estimated development timeline.
+- Recommended technical approach.
+- Required third-party software, licenses and services.
+- Estimated monthly operating costs.
+- Estimated ongoing maintenance and support costs.
+- Relevant references from similar projects.
+- Any assumptions, technical limitations or exclusions affecting your estimate.
+
+We understand that a final binding quotation may require additional technical information and access to our existing ERP system. However, we expect a realistic preliminary cost estimate or price range based on the provided project requirements.
+
+**Please do not request an introductory call before submitting your initial cost estimate.**
+
+Once we have received and reviewed the proposals, we will shortlist the most suitable candidates based on their experience, technical approach, estimated costs and development timeline.
+
+We will then arrange individual video calls with the shortlisted candidates to discuss the project in more detail, clarify technical requirements and agree on the final scope, pricing and development milestones.
+
+We prefer fixed-price agreements with clearly defined milestones, deliverables and acceptance criteria.
+
+Applications without an initial cost estimate or realistic budget range will not be considered.
+
+## 1. Existing ERP and OpenAI Infrastructure
+
+Our existing ERP system, GrünERP, already includes an integrated AI solution powered by OpenAI.
+
+We do not require the development of a separate AI system, chatbot or independent AI infrastructure.
+
+The new employee application must connect to and utilize our existing OpenAI integration within GrünERP.
+
+The developer should:
+
+- Review the existing ERP architecture.
+- Review the existing OpenAI integration.
+- Reuse existing AI functionality wherever possible.
+- Extend existing AI functions where necessary.
+- Connect new application functions to the existing ERP AI system.
+- Enable structured AI commands and automated workflows.
+- Reuse existing authentication and permission systems.
+- Maintain centralized AI configuration and cost management.
+- Avoid duplicated AI infrastructure and unnecessary API costs.
+- Ensure that AI-generated actions are traceable and subject to appropriate approval rules.
+
+Please include any necessary extensions to the existing OpenAI integration in your initial cost estimate.
+
+## 2. Employee and Team Management
+
+- Individual employee accounts.
+- Team-based access.
+- Role-based permissions.
+- Employee and team assignments.
+- Daily and weekly schedules.
+- Working time overview.
+- Vacation and absence management.
+- Employee notifications.
+- Multilingual interface.
+- Individual employee dashboard.
+- Overview of assigned vehicles and equipment.
+
+Existing employee information and user permissions should be retrieved from our ERP.
+
+## 3. Daily Work Planning
+
+Employees should receive all relevant information about their assigned jobs directly through the application.
+
+- Daily work schedule.
+- Customer addresses.
+- Navigation to job locations.
+- Assigned service positions.
+- Planned working hours.
+- Customer requirements.
+- Project descriptions.
+- Special instructions.
+- Site photographs.
+- Construction drawings.
+- Documents and attachments.
+- Upcoming assignments.
+- Changes to daily schedules.
+- Notifications about new or modified jobs.
+
+The office should continue to manage appointments and customer scheduling through our existing ERP.
+
+## 4. Morning Preparation and Loading Checklists
+
+Before leaving our company premises, employees should receive an automatically generated checklist covering all assignments scheduled for the day.
+
+The checklist should include:
+
+- Required materials.
+- Required machinery.
+- Required tools.
+- Consumables.
+- Personal protective equipment.
+- Vehicle loading requirements.
+- Project-specific equipment.
+
+Employees should be able to confirm the availability of each item.
+
+Missing materials, tools or equipment must automatically generate a notification or task for the office or operational management.
+
+The operational manager should be able to prepare and adjust these checklists through the ERP.
+
+## 5. Digital Time Tracking
+
+- Individual time tracking.
+- Team-based time tracking.
+- Start and end of work.
+- Preparation time.
+- Loading time.
+- Travel time.
+- Breaks.
+- Project-related working hours.
+- Working hours per service position.
+- Disposal trips.
+- Material collection trips.
+- Productive and non-productive working hours.
+- Manual corrections.
+- Approval workflows.
+- Planned-versus-actual working time comparison.
+- Automatic notifications when planned working hours are likely to be exceeded.
+
+The application should distinguish between different types of working time and automatically assign recorded hours to the relevant projects.
+
+Changes to recorded working hours must be documented through an audit log.
+
+## 6. Digital Work Reports
+
+Employees should be able to create structured digital work reports directly from the construction site.
+
+Required information:
+
+- Completed services.
+- Completed quantities.
+- Actual working hours.
+- Material consumption.
+- Machinery usage.
+- Waste quantities.
+- Disposal documentation.
+- Before-and-after photographs.
+- Videos.
+- Voice notes.
+- Written comments.
+- Customer signatures.
+- Incomplete work.
+- Reasons for delays.
+- Additional work requirements.
+- Site conditions.
+- Project progress.
+
+Work reports should automatically be transferred to the corresponding ERP project.
+
+The office should be able to review, correct and approve submitted work reports.
+
+The system should support automatic generation of structured PDF work reports where required.
+
+## 7. Material and Equipment Management
+
+- Project-specific material requirements.
+- Material requests.
+- Additional material requests.
+- Material consumption tracking.
+- Remaining materials.
+- Material losses.
+- Return of unused materials.
+- Machinery requirements.
+- Tool requirements.
+- Equipment availability.
+- Integration with ERP inventory management.
+- Notifications to operational management and office staff.
+
+The operational manager should be able to prepare material and equipment requirements for upcoming construction projects.
+
+Material requests should be linked to the relevant projects and existing ERP purchasing workflows.
+
+Employees should be able to report defective machinery, missing tools and damaged equipment.
+
+## 8. Additional Work and Change Orders
+
+Employees should be able to report unexpected work directly from the construction site.
+
+Examples:
+
+- Additional excavation.
+- Unexpected soil conditions.
+- Additional material requirements.
+- Additional working hours.
+- Changes requested by customers.
+- Additional construction services.
+
+The application should:
+
+- Document additional work.
+- Capture photographs and measurements.
+- Notify the office.
+- Prepare structured change-order requests.
+- Display the current approval status.
+- Document customer approval.
+- Prevent unauthorized additional work from being treated as approved.
+
+Additional work should be connected to the existing ERP quotation and change-order management system.
+
+## 9. Project Progress and Quality Control
+
+- Progress tracking per service position.
+- Completed and remaining quantities.
+- Planned-versus-actual comparison.
+- Project completion status.
+- Quality control checklists.
+- Photographic documentation.
+- Reporting of defects.
+- Complaint management.
+- Follow-up work.
+- Final project acceptance.
+- Digital customer signatures.
+- Documentation of unfinished work.
+- Notifications to responsible managers.
+
+## 10. AI-Assisted Employee Application
+
+The application must use our existing OpenAI integration within GrünERP.
+
+Employees should be able to communicate with the existing AI through text and voice.
+
+Example commands:
+
+- What is my next assignment?
+- What tools do we need today?
+- Which materials are required for this project?
+- Translate these customer instructions into Russian.
+- Create a work report from my voice recording.
+- Report that we need additional materials.
+- Inform the office that the planned working time is insufficient.
+- Show me the construction instructions.
+- Prepare a request for additional work.
+- Document the work we completed today.
+- Report a problem with our machinery.
+- Show me the relevant construction drawings.
+- Tell me which tasks are still unfinished.
+
+The existing AI integration should be extended to support:
+
+- Speech-to-text.
+- Text-to-speech where appropriate.
+- Automatic translation.
+- Structured work report generation.
+- Extraction of relevant information from employee messages.
+- Creation of ERP tasks.
+- Preparation of material requests.
+- Access to authorized project information.
+- Identification of missing information.
+- Employee assistance based on company instructions.
+
+The AI must not invent working hours, quantities, material consumption or customer approvals.
+
+All AI-generated information must be based on actual employee input, authorized ERP data or verified company information.
+
+## 11. Communication and Notifications
+
+- Communication between employees and office staff.
+- Project-related messages.
+- Team notifications.
+- Schedule changes.
+- Material requests.
+- Urgent operational messages.
+- Read confirmations.
+- Push notifications.
+- Automatic translation.
+- Communication history.
+
+Communication should be assigned to the corresponding employee, team, project or customer where applicable.
+
+## 12. Integration with Other Development Projects
+
+The application should be prepared for integration with:
+
+- Our existing GrünERP system.
+- Existing OpenAI integration.
+- Planned winter maintenance management software.
+- Planned digital LiDAR measurement and CAD planning software.
+- Inventory management.
+- Purchasing.
+- Project management.
+- Time tracking.
+- Financial reporting.
+- Document management.
+
+Existing ERP functionality should be reused wherever possible.
+
+We do not want separate customer databases, employee databases, calculation systems, inventory systems or AI infrastructures.
+
+The ERP must remain the central source of business data.
+
+## 13. Technical Requirements
+
+- Android and iOS support.
+- Smartphone and tablet compatibility.
+- Offline functionality.
+- Automatic synchronization when internet access becomes available.
+- Conflict handling during synchronization.
+- Secure API integration.
+- Role-based permissions.
+- German, English and Russian language support.
+- Expandable language system.
+- Secure authentication.
+- GDPR-compliant data processing.
+- Controlled and legally compliant location tracking.
+- Modular architecture.
+- Automated testing.
+- Complete technical documentation.
+- Full access to custom-developed source code.
+- Deployment and maintenance documentation.
+- Backup and recovery procedures.
+
+Please recommend the most suitable technology, such as Flutter, React Native or a Progressive Web App, based on our existing ERP architecture.
+
+We prefer a cost-efficient, reliable and maintainable solution.
+
+## 14. First Functional Prototype
+
+The first milestone should demonstrate:
+
+1. Employee login using the existing ERP authentication system.
+2. Display of assigned daily jobs.
+3. Retrieval of project information from our ERP.
+4. Display of material and tool checklists.
+5. Recording of working hours.
+6. Creation of a digital work report.
+7. Upload of before-and-after photographs.
+8. Recording of material consumption.
+9. Reporting of additional work.
+10. Transfer of completed information to our ERP.
+11. Basic offline functionality.
+12. Synchronization after reconnecting to the internet.
+13. Connection to the existing OpenAI integration.
+14. AI-assisted work report generation from a voice recording.
+
+## 15. Expected Deliverables
+
+- Technical feasibility assessment.
+- Recommended application architecture.
+- UI/UX design.
+- Functional prototype.
+- Complete employee application.
+- ERP integration.
+- Existing OpenAI integration extensions.
+- Administrative configuration.
+- Testing.
+- Source code.
+- Technical documentation.
+- Deployment.
+- Maintenance proposal.
+
+## 16. Development and Ownership Requirements
+
+All custom-developed source code, technical documentation and deployment configurations must be accessible to our company.
+
+The application must be maintainable and expandable by other qualified developers in the future.
+
+Existing software components and libraries should be reused where appropriate, subject to their licensing conditions.
+
+Please clearly distinguish between:
+
+- Existing ERP functionality.
+- Existing OpenAI functionality.
+- Required ERP extensions.
+- Required AI extensions.
+- Custom application development.
+- Third-party services.
+- Required licenses.
+- Prototype development.
+- Complete implementation.
+- Optional future features.
+- Monthly operating costs.
+
+The existing ERP technology stack and technical documentation will be provided during the technical assessment.
+
+We look forward to receiving your written technical proposal and initial cost estimate before arranging an introductory call."
+Data Integration and Dashboard Developer,Posted 2 days ago,2–3 дні тому,Hourly,30.0,50.0,Intermediate,1 to 3 months,Less than 30 hrs/week,New Zealand,0.0,"Jul 19, 2026",Новий (2026),50+,1,yesterday,"Claude / Anthropic, Azure, ETL / Data Pipelines",Data Engineering,"We need a developer to connect live data feeds from our key software systems into a centralized database. The goal is to create a reliable data pipeline that supports AI modeling and reporting across the entire company. You will help design the integration architecture, build the data flow, and support the creation of a dashboarding platform. Access/security to be managed through Microsoft Azure.
+
+Experience working with real-time data, database structures, and reporting tools is important. This is a part-time project for someone who can help turn live business data into actionable insights.
+
+Current software in use:
+- Procore
+- Pipedrive
+- Microsoft365/Sharepoint
+- Xero
+- Employment Hero
+- Approvalmax
+
+We use Copilot for core company AI so database etc should ideally be able to connect to this in the future, but can use other options like Claude Code to create the systems to begin with.
+All building/ownership at every level to be done through our company accounts.
+
+Ongoing maintenance and future projects/AI projects possible if delivery is acceptable for this project."
+"Technical Manager with deep skills in Cloud, Data, Applications and Infrastructure",Posted 2 days ago,2–3 дні тому,Hourly,20.0,50.0,Expert,More than 6 months,30+ hrs/week,United States,50.0,"Oct 10, 2026",Новий (2026),50+,0,2 days ago,"Cloud / Infrastructure, System Architecture",Other,"I'm looking for a Technical Manager who has deep technical expertise across applications, cloud, data and infrastructure. The person does not have to have hands-on experience, but should be able to understand techncial details, speak to the technical details and make architectural recommendations. The Technical Manager is expected to have strong technical acumen and the ability to write, draw and explain technical details. Additionally, the Manager will need to have exceptional communication skills to articulate to clients, speak with confidence and clarity and hold a conversation to brainstorm and engage."
+Full-Stack Developer to Add an AI (LLM) Feature to Our Web App and Deploy on AWS with CI/CD,Posted yesterday,Сьогодні / Вчора,Hourly,30.0,60.0,Intermediate,1 to 3 months,Less than 30 hrs/week,United States,88.0,"May 28, 2018",З досвідом (до 2026),50+,0,3 hours ago,"React, Python, FastAPI, PostgreSQL, Vector DB, LLM / GenAI, OpenAI, Claude / Anthropic, RAG, AWS, Docker, Terraform, CI/CD, Git, Cloud / Infrastructure",AI / ML,"We have a working web app (React front end, Python/FastAPI back end, PostgreSQL) and want to add an AI assistant feature that answers user questions using our own documents.
+
+What we need:
+- Integrate an LLM API (OpenAI or Anthropic) with retrieval over our docs (RAG, vector store of your choice)
+- Simple chat UI component in the existing React app
+- Containerize the app with Docker and deploy to AWS (ECS or similar), infrastructure as code preferred (Terraform)
+- CI/CD pipeline with GitHub Actions (test, build, deploy to staging and production)
+- Basic monitoring/logging and a short handover doc
+
+Nice to have: experience controlling LLM costs and latency in production.
+
+When applying, please include:
+1.  A similar project you delivered (links or GitHub welcome)
+2. Your estimated timeline for this scope
+3. Your availability and time zone overlap with US Eastern"
+"Senior Full-Stack Engineer (JavaScript, TypeScript, Python, Java, Ruby on Rails, or Go)",Posted yesterday,Сьогодні / Вчора,Hourly,15.0,35.0,Intermediate,More than 6 months,30+ hrs/week,Brazil,20.0,"Sep 5, 2025",З досвідом (до 2026),50+,1,1 hour ago,"React, Next.js, TypeScript, JavaScript, Python, Java, Ruby on Rails, Go, REST / APIs, AWS, Azure, GCP, Docker, CI/CD, Git, Cloud / Infrastructure, System Architecture",Full-Stack / Web,"We’re looking for an experienced Senior Full-Stack Engineer with strong problem-solving skills, excellent communication, and fluent English.
+
+The ideal candidate has solid experience building and maintaining scalable web applications, working across frontend and backend systems, and contributing to technical decisions.
+
+Required Skills
+- Strong professional experience with JavaScript and TypeScript.
+- Full-stack development experience with modern frontend frameworks such as React, Next.js, or similar.
+- Backend experience with one or more of the following: Python, Java, Ruby on Rails, or Go.
+- Experience designing and integrating REST APIs and working with databases.
+- Understanding of application architecture, performance optimization, and scalable systems.
+- Experience with Git, testing, debugging, and modern development workflows.
+- Ability to work independently and take ownership of assigned tasks.
+
+Communication Requirements
+- Fluent English, both written and spoken.
+- Comfortable discussing technical topics, participating in meetings, and explaining implementation decisions.
+- Able to communicate clearly with an international team.
+
+Preferred Qualifications
+- 5+ years of professional software development experience.
+- Experience working on production-grade applications.
+- Familiarity with cloud platforms such as AWS, GCP, or Azure.
+- Experience with CI/CD, Docker, and automated testing.
+- Strong analytical and problem-solving abilities.
+
+Working Arrangement
+- Remote contract position.
+- Flexible working arrangements, with reasonable overlap with our team's working hours.
+- Open to qualified applicants worldwide.
+- Long-term collaboration opportunity for the right candidate.
+
+How to Apply
+Please include:
+1. A brief introduction and overview of your experience.
+2. Your strongest frontend and backend technologies.
+3. Examples of relevant projects or applications you have built.
+4. Your spoken and written English proficiency.
+5. Your availability and expected hourly rate.
+
+We’re looking for a senior engineer who can communicate effectively, write maintainable code, solve complex problems, and contribute meaningfully to the development team."
+Senior Full-Stack / DevOps Developer – Next.js + Supabase + Telegram APIs (Ad-Tech SaaS),Posted yesterday,Сьогодні / Вчора,Hourly,45.0,70.0,Intermediate,More than 6 months,30+ hrs/week,United States,57.0,"Jan 13, 2012",З досвідом (до 2026),50+,0,21 hours ago,"React, Next.js, TypeScript, Tailwind CSS, Python, Node.js, PostgreSQL, Supabase, Redis, Claude / Anthropic, CI/CD, Vercel, Telegram API, ERP / CRM, SaaS",Full-Stack / Web,"We are an ad-tech SaaS. Businesses use our platform to create, run and track ad campaigns on Telegram.  We need a strong developer who can own DevOps and also work on product features.
+
+What you will do
+
+Own our infrastructure: deploys, environment variables, cron jobs, staging vs production, monitoring and alerts.
+Finish our staging setup (separate database, Redis, branch deploys) and help us upgrade Next.js 14 → 15.
+Improve speed, reliability and security (we run regular security audits).
+Build and fix features across the platform: campaign flow, billing ledger, admin tools.
+Work with Telegram: Bot API, Mini Apps (TMA), the Telegram Ads API, and some MTProto (Telethon) scripts.
+Our stack
+
+Next.js 14 (App Router), TypeScript, React, Tailwind
+Postgres, SQL migrations, RLS
+serverless functions, cron, Redis
+Node.js and Python scripts
+Integrations: Telegram Bot API + Mini Apps, Telegram Ads API, payment gateway, invoicing API, CRM
+Must have
+
+4+ years with Next.js / Node.js / TypeScript in production
+Strong Postgres / Supabase (migrations, RLS, query performance)
+Real DevOps on Vercel or similar: CI/CD, env management, staging, logs
+Hands-on Telegram Bot API experience (show us a bot you built)
+Careful with money and data: you test before you ship, you never ""just push to prod""
+Good written English. You explain clearly what you changed and why.
+Nice to have
+
+Telegram Mini Apps (WebApp SDK) and Telegram Ads API
+Telethon / MTProto
+Ad-tech, billing systems, or multi-tenant SaaS
+Experience working with AI coding tools (we use Claude Code daily)
+
+To apply, answer these:
+
+Link to a Telegram bot or Mini App you built. What did it do?
+Describe a production deploy that went wrong. How did you find and fix it?
+How do you set up a staging environment that shares nothing with production?
+Your hourly rate and weekly availability."
+Developer to update AI workflow for legal non-profit,Posted yesterday,Сьогодні / Вчора,Hourly,25.0,47.0,Expert,Less than 1 month,Less than 30 hrs/week,Canada,100.0,"Dec 8, 2026",Новий (2026),50+,1,2 hours ago,"Claude / Anthropic, AI Workflow Automation, Google Drive API",AI / ML,"Looking for a developer with AI integration experience. We need help connecting/debugging our Google drive workflow with Claude API.
+
+Must have experience in AI workflow integrations, Google drive, backend developement.
+
+Nice to have:
+- Previous experience working with non-profits
+- Legal software development"
+Amazon Business Analyst & Dashboard Developer,Posted yesterday,Сьогодні / Вчора,Hourly,16.0,36.0,Intermediate,1 to 3 months,Less than 30 hrs/week,United States,100.0,"Dec 18, 2024",З досвідом (до 2026),50+,0,yesterday,"AI Workflow Automation, Data Analytics / BI, Amazon SP-API / FBA",E-commerce,"I’m an Amazon seller looking for an experienced developer and business analyst to build a complete, intelligent dashboard for my Amazon business.
+
+I don’t just need a dashboard that displays numbers. I want a system that analyzes my business, identifies problems, highlights opportunities, and tells me what actions I should take to improve sales and profitability.
+
+Key Requirements
+
+Sales & Profitability
+
+Total sales, revenue, expenses, and net profit.
+Product-wise sales, costs, profit, and margins.
+Amazon fees, refunds, returns, and FBA expenses.
+Daily, weekly, and monthly performance.
+
+2. PPC & Advertising
+
+Total and product-wise advertising spend.
+Campaign, ad group, keyword, and search term analysis.
+ACOS, TACOS, ROAS, CPC, CTR, and conversion rates.
+Identify wasted ad spend, negative keyword opportunities, and campaigns requiring optimization.
+
+3. Listings, SEO & Competitors
+
+Listing quality and optimization suggestions.
+Keyword research, ranking, and indexing.
+Missing keywords and product SEO opportunities.
+Title, bullet point, description, and image improvements.
+Competitor pricing, keywords, and listing analysis.
+
+4. Forecasting & Inventory
+
+Estimated sales and profits for the next 7, 30, and 90 days.
+Product-level sales forecasts.
+Future advertising spend and inventory requirements.
+Sales trends and declining product alerts.
+
+5. AI-Powered Business Analysis
+This is the most important part. I want the dashboard to work like an experienced Amazon Business Analyst and tell me:
+Which products are profitable or losing money?
+Where am I wasting money?
+Which campaigns, keywords, and listings need attention?
+Why are sales or profits increasing or decreasing?
+What opportunities am I missing?
+What actions should I take to improve performance?
+I also want automated Red, Yellow, and Green alerts with clear, prioritized recommendations explaining the problem, its cause, and the suggested action.
+Required Experience
+Amazon FBA business analysis.
+Seller Central SP-API and Amazon Advertising API.
+PPC management and profitability analysis.
+Business Intelligence and dashboard development.
+AI automation, data analytics, and forecasting.
+When Applying
+Please share your relevant previous projects, recommended technology stack, development approach, estimated timeline, and budget.
+My goal is simple: One dashboard where I can see everything about my Amazon business, understand what’s happening, identify what’s going wrong, discover growth opportunities, and know exactly what I should do next."
+"Senior AI Engineer & full-stack Developer | Generative AI, AI Agents, LLMs, RAG & Automation",Posted 2 days ago,2–3 дні тому,Hourly,20.0,38.0,Expert,1 to 3 months,Less than 30 hrs/week,United States,0.0,"Dec 7, 2026",Новий (2026),50+,0,yesterday,"Vector DB, LLM / GenAI, OpenAI, Claude / Anthropic, Gemini, RAG, AI Agents, LangChain / LangGraph, CrewAI / AutoGen, Voice AI, Prompt Engineering, AI Workflow Automation, Data Analytics / BI, ERP / CRM, Cloud / Infrastructure, System Architecture, SaaS",AI / ML,"We are looking for an experienced Senior AI Engineer and AI-first Full-Stack Developer specialising in designing, developing, and implementing intelligent AI-powered applications, autonomous AI agents, enterprise automation solutions, and scalable digital products.
+The ideal candidate should have strong expertise in Generative AI, Large Language Models (LLMs), AI Agents, Agentic AI, Retrieval-Augmented Generation (RAG), LLM Fine-Tuning, Prompt Engineering, and AI-powered workflow automation. The candidate should also be proficient in leveraging modern AI development tools to accelerate product development, build MVPs, and transform business requirements into production-ready applications.
+Key Responsibilities
+Design, develop, and deploy Generative AI applications using OpenAI, Claude, Gemini, and other LLM platforms.
+Build intelligent AI agents, autonomous agents, multi-agent systems, and AI-powered assistants.
+Develop RAG-based applications, knowledge management systems, semantic search, and AI-powered document processing solutions.
+Implement AI workflow automation, business process automation, and intelligent decision-making systems.
+Integrate LLMs and AI capabilities into existing applications, SaaS platforms, CRM, ERP, and enterprise systems.
+Develop advanced prompt engineering strategies, context management, and structured AI output generation.
+Implement AI orchestration using LangChain, LangGraph, CrewAI, AutoGen, and Semantic Kernel.
+Work with vector databases and embedding technologies, including Pinecone, Weaviate, ChromaDB, and Qdrant.
+Develop AI-powered chatbots, voice assistants, conversational AI, and customer support automation.
+Implement LLM fine-tuning, model evaluation, optimization, and inference pipelines.
+Build AI-powered analytics, predictive models, recommendation engines, and intelligent reporting systems.
+Leverage AI coding and development tools to rapidly build, test, deploy, and scale MVPs and production applications.
+Integrate third-party APIs, databases, cloud services, and external AI models.
+Ensure AI solutions are scalable, secure, reliable, cost-efficient, and production-ready.
+Monitor AI performance, optimize token consumption, reduce hallucinations, and improve response accuracy.
+Maintain technical documentation and provide ongoing improvements to deployed AI solutions.
+
+Preferred Experience
+Experience developing and launching production-grade AI applications and SaaS products.
+Experience building AI-powered CRM, ERP, business intelligence, and enterprise automation platforms.
+Experience developing AI agents capable of executing multi-step tasks and interacting with external tools and APIs.
+Experience building MVPs rapidly using AI-assisted development workflows.
+Understanding of AI security, responsible AI, data privacy, model optimization, and LLM cost management.
+Ability to independently translate business requirements into technical architecture and working solutions.
+Expected Capabilities
+We are looking for someone who can take an idea from concept to a functional AI-powered product, build intelligent automation systems, integrate advanced AI capabilities into existing business applications, and deliver scalable production-ready solutions.
+The ideal candidate should combine strong AI engineering expertise with full-stack development capabilities, product thinking, and practical experience using modern AI tools to accelerate development without compromising software quality."
+Senior Full Stack Engineer for Digital Health,Posted yesterday,Сьогодні / Вчора,Hourly,20.0,50.0,Expert,1 to 3 months,Less than 30 hrs/week,United States,0.0,"Dec 8, 2026",Новий (2026),50+,8,2 hours ago,"REST / APIs, FHIR / Digital Health, System Architecture",Full-Stack / Web,"PRAXIS Healthspan is building a digital health platform and companion mobile app that help people adopt and sustain behaviors that improve their health and wellbeing. We’re seeking a hands-on technical lead who can design the architecture, write production code, and work directly with the founder, a behavioral medicine researcher.
+
+At the heart of PRAXIS is a longitudinal Living Portrait. It brings together a person’s goals, self-reported health information, baseline and repeat assessments, and, with permission, data from wearables, mobile devices, and clinical sources. The platform uses this information and relevant environmental conditions to recommend a specific health-promoting behavior and compare practical ways to carry it out. The app captures what the person actually did and how it went, so that experience can inform the next recommendation.
+
+Initial paid engagement
+
+We have an existing mobile prototype. The first assignment is to run it, assess which components are reusable, and deliver three things:
+- A system diagram showing what runs on the phone, what runs on the platform, and how data moves between them.
+- A walkthrough of one example, from an assessment or device observation through a recommendation, participant feedback, and an updated Living Portrait.
+- A phased implementation proposal with deliverables, cost estimates, dependencies, and any specialist expertise required.
+Successful completion may lead to a longer implementation engagement.
+
+Experience we’re looking for
+- Personal responsibility for shipping a mobile product and its backend into production.
+- Experience designing APIs, longitudinal data models, permissions, and integrations for sensitive personal data.
+- Ability to translate domain experts’ rules into testable software and explain why the system produced a given recommendation.
+- Experience with one or more of the following would be valuable: digital health, wearable data, clinical interoperability such as FHIR, or location-based environmental data.
+To apply: Describe one relevant product you personally helped ship. What did you code? How did the system use incoming data to guide a decision or recommendation? If applying through an agency, identify who would conduct the architecture review and who would write the implementation code. Please quote the initial review separately."
+Next.js + AI SaaS Project: Long-Term Freelance Work,Posted 4 days ago,4+ днів тому,Hourly,35.0,65.0,Expert,More than 6 months,Less than 30 hrs/week,India,0.0,"Dec 5, 2026",Новий (2026),20 to 50,5,6 hours ago,"Next.js, TypeScript, Tailwind CSS, shadcn/ui, LLM / GenAI, OpenAI, Claude / Anthropic, RAG, SaaS",Full-Stack / Web,"We're building an AI-powered SaaS product and hiring freelance developers to help with frontend and full-stack work.
+
+Our stack:
+- Next.js (App Router) and TypeScript
+- shadcn/ui and Tailwind CSS
+- LLM APIs such as OpenAI and Anthropic
+
+The work includes:
+- Building clean, modern dashboard UI
+- Integrating AI features (streaming responses, tool calling, RAG)
+- Connecting auth, billing, and database layers
+
+What we're looking for:
+- Strong experience with Next.js, TypeScript, and shadcn/ui
+- Real experience shipping AI features in production
+- Good communication and reliable availability
+
+This is a long-term opportunity for the right person, with part-time or full-time hours depending on your availability.
+
+If this sounds like a fit, send a proposal and we'll get back to you quickly."
+AI Infrastructure & Automation Architect | Building Scalable AI-Driven Business Systems,Posted 13 hours ago,Сьогодні / Вчора,Hourly,40.0,60.0,Expert,More than 6 months,Less than 30 hrs/week,United Kingdom,0.0,"Dec 9, 2026",Новий (2026),50+,0,9 hours ago,"Python, REST / APIs, PostgreSQL, LLM / GenAI, OpenAI, Claude / Anthropic, RAG, AI Agents, LangChain / LangGraph, CrewAI / AutoGen, AI Workflow Automation, Cloud / Infrastructure, System Architecture",AI / ML,"We are an established London-based specialty construction company with multiple operating divisions, an established workforce, existing technology infrastructure, and ambitious plans to grow into a larger multi-company organization.
+
+We are making a significant long-term investment in AI and automation, and we're looking for an exceptional Senior AI Systems Architect & Engineer to help us build something much bigger than a collection of AI tools.
+
+Our vision is to create an intelligent business operating system that helps run the organization, supports executive decision-making, coordinates daily operations, and gives leadership real-time visibility into what is happening across the company.
+
+Think of it as building an AI-powered management infrastructure that understands how our CEO thinks, how the business operates, what employees are responsible for, how decisions are made, and when something needs attention.
+
+What You'll Be Building
+You'll architect and develop a centralized AI platform with specialized capabilities working together through a shared intelligence and coordination framework.
+
+The initial priorities include:
+
+Executive AI Assistant: Understand business communications, prioritize emails, draft responses, identify commitments, and manage executive tasks.
+Employee Accountability: Track responsibilities, deadlines, deliverables, overdue items, and departmental performance using verified business information.
+Meeting Intelligence: Turn meetings into documented decisions, assigned responsibilities, and trackable follow-ups.
+Residential & Commercial Estimating: Build intelligent pricing systems using historical projects, labor rates, material costs, supplier data, and our established estimating methodologies.
+AI Chief of Staff: Consolidate information across departments, identify operational issues, coordinate workflows, and deliver actionable daily executive reports.
+Executive Command Center: Create a secure, mobile-friendly interface where leadership can interact with the entire system.
+Over time, we envision 25–50+ specialized AI capabilities supporting everything from financial oversight and project profitability to procurement, operations, business development, and eventually multiple companies.
+
+The Engineering Challenge
+This requires someone who understands how to build reliable production systems, not just connect APIs and create AI demos.
+
+You should have strong experience with:
+
+Python, backend engineering, and scalable system architecture.
+LLMs, tool calling, RAG, and agentic AI.
+Multi-agent orchestration and persistent workflows.
+PostgreSQL, APIs, webhooks, and third-party integrations.
+Cloud infrastructure, authentication, security, and permissions.
+Human-in-the-loop approvals, testing, monitoring, and error recovery.
+AI evaluation, cost optimization, and production deployment.
+Experience with OpenAI, Anthropic, LangGraph, PydanticAI, and n8n is valuable.
+
+We value engineering judgment over unnecessary complexity. Not everything needs to be an AI agent. Deterministic software, traditional automation, and validated calculations should be used wherever they are more reliable.
+
+What We're Looking For
+We need someone who can take ownership of the technical vision, evaluate our existing infrastructure, make architectural decisions, build working systems, and continuously improve them.
+
+You'll work directly with company ownership and collaborate with our internal business systems, operations, estimating, and automation teams.
+
+We expect working demonstrations, measurable milestones, clear documentation, and transparent communication.
+
+The First 90 Days
+The initial engagement will focus on technical discovery, a working prototype, executive email and task management, operational intelligence, pricing prototypes, and an initial executive command center.
+
+We have an aggressive development vision, but quality, security, and reliability matter more than artificial deadlines.
+
+A Long-Term Opportunity
+This is not a short-term chatbot project or a one-time automation assignment.
+
+We are looking for someone who wants to take ownership of building and potentially leading the AI technology infrastructure of a growing organization for years to come.
+
+All development will be company-controlled, with documented architecture, source code ownership, and proper technical handover.
+
+We are looking for someone with real experience building AI applications, integrating LLMs and APIs, designing databases, automating workflows, and developing scalable software systems. Strong knowledge of system architecture, security, testing, and production deployment is important.
+
+The selection process will include an initial proposal review, portfolio evaluation, a technical interview, and, where appropriate, an independent technical assessment. Shortlisted candidates may also be invited to participate in a paid technical discovery or prototype engagement. Any technical challenge involving development work will be paid and use synthetic or sanitized business data.
+
+The initial engagement will be approximately 90 days, with the possibility of continuing for 12 months or longer. The position is remote and open worldwide. We prefer someone available for 30–40 hours per week, with at least three hours of overlap with London business hours, Monday through Friday.
+
+This is an opportunity to help build the foundation of a long-term AI-powered business platform. We are not looking for impressive AI demonstrations; we are looking for someone who can turn ideas into working, dependable software.
+
+If you have the experience and technical ability to take on this challenge, we would be interested in hearing from you."
+Building a Supplier Relationship Management Platform,Posted yesterday,Сьогодні / Вчора,Hourly,20.0,38.0,Expert,1 to 3 months,Less than 30 hrs/week,United States,91.0,"Feb 13, 2020",З досвідом (до 2026),50+,0,2 hours ago,"React, Next.js, TypeScript, C#, .NET, REST / APIs, Excel / VBA, SQL Server / Azure SQL, Azure, Git, Data Analytics / BI, ERP / CRM, OAuth2 / Entra ID, Cloud / Infrastructure",Full-Stack / Web,"PICA Manufacturing Solutions is a U.S.-based electronics manufacturer of flexible circuits, rigid-flex PCBs and PCB assemblies. We're looking for an experienced full-stack developer or small team to build a secure cloud application for our sites in the U.S., Malaysia and China.
+
+The application has two modules that share one database:
+
+Global Supplier Management: a supplier directory with advanced filters, comparison, certifications, an Approved Vendor List, scorecards and risk tracking.
+Global Quoting: RFQ management, quote builders for HQ and manufacturing sites, automatic quote numbering, PDF quotes, approvals and win/loss analytics.
+
+The scope also includes:
+Rule-based supplier matching from quote specifications.
+Moving our existing Excel/VBA costing models into the app and checking the results against them.
+Role- and site-based permissions with Microsoft Entra ID sign-in.
+A documented API for future ERP, Power BI and AI integrations.
+
+Preferred stack: React/Next.js, TypeScript, ASP.NET Core (C#), Azure SQL, Azure Blob Storage, Entra ID. We're open to alternatives if you explain why.
+
+What we're looking for:
+Proven enterprise full-stack work, ideally on manufacturing, ERP or supply chain systems.
+Strong Azure, C#, React and SQL skills.
+Experience turning complex Excel/VBA models into web applications.
+
+How we'll work:
+We start with a paid discovery and proof of concept before awarding the full project.
+Payment is by fixed-price milestones, with weekly demos and testing before each payment.
+All code is kept in a PICA-owned GitHub repository and Azure environment.
+An NDA and an IP assignment are required.
+No subcontracting without our approval.
+Development uses only sample or cleaned-up data."
+AI Developer Needed to Build a Voice-Controlled Business Assistant & Scalable SaaS Platform.,Posted yesterday,Сьогодні / Вчора,Fixed,15000.0,15000.0,Expert,Not specified,Not specified,United States,0.0,"Dec 8, 2026",Новий (2026),50+,5,6 hours ago,"iOS, Voice AI, SaaS",AI / ML,"I’m a tattoo artist looking to build an AI voice assistant that I can talk to from my iPhone. It should check today’s bookings, manage deposits, and help draft replies to Instagram messages, with my approval before sending. My tattoo shop would be the testing ground, but I want the software to be customizable for other appointment-based businesses like barbers, hairstylists, and detailers. I’m looking for a developer who can build a prototype I can test in my own business and eventually scale it into a commercial platform. Please share your approach, timeline, pricing structure, and estimated monthly overhead. The 15,000-dollar budget is for the initial prototype, not the entire commercial platform."
+Mobile App Developer for React Native MVP (iOS & Android),Posted yesterday,Сьогодні / Вчора,Hourly,25.0,45.0,Intermediate,1 to 3 months,Not sure,Poland,34.0,"Mar 3, 2026",Новий (2026),50+,0,10 hours ago,"Figma, Flutter, React Native, iOS, Android, Supabase, Firebase, Stripe",Mobile,"We are a startup building a booking app for fitness studios. We need a mobile app developer to build the MVP in React Native (Flutter is fine too) for iOS and Android: sign-up and login, class schedule, booking and payments with Stripe, push notifications, Firebase or Supabase backend, release to the App Store and Google Play. Designs are ready in Figma. Please share 1–2 mobile apps you shipped."
+"Full-Stack Developer for Custom CRM + Inventory Integration (Fixed Price, Ongoing Work)",Posted 22 hours ago,Сьогодні / Вчора,Hourly,25.0,47.0,Expert,1 to 3 months,Not sure,United States,0.0,"Dec 8, 2026",Новий (2026),50+,0,3 hours ago,"React, Next.js, Node.js, PostgreSQL, Supabase, OpenAI, Stripe, Twilio, ERP / CRM",Full-Stack / Web,"I run a software agency that builds custom business systems for local companies. I need a full-stack developer to build a custom system for an industrial parts and fastener supplier.
+
+WHAT YOU'LL BUILD (Version 1):
+- CRM: customers, contacts, notes, order history
+- Order board: request → quote → ordered → delivered → invoiced → paid
+- Quote and invoice tools with ""pay now"" (Stripe) and automatic late reminders
+- Owner dashboard: sales this month, open quotes, unpaid invoices, top customers
+- Staff logins with roles (front desk, sales, warehouse, owner)
+- Connection to their existing inventory software (Acctivate). API if available, import/export if not
+- Field service tracking: customer sites, restock schedules, phone reports with photos
+- Delivery tracking with ""out for delivery"" / ""delivered"" texts and photo proof
+- Document storage: certificates attached to each order (PDF upload)
+- Business texting and missed-call text back (Twilio)
+- AI features: draft quotes, flag customers who haven't ordered in 30/60/90 days, summarize messages
+
+PREFERRED STACK:
+Next.js / React, Node.js, PostgreSQL (Supabase is a plus), Twilio, Stripe, OpenAI API. Open to your recommendation if you explain why.
+
+HOW WE WORK:
+- Fixed price, paid by milestone
+- All code, hosting and database accounts are owned by my company
+- NDA required
+- Small paid test task before the main project
+- More client projects to follow if this goes well. Looking for a long-term developer
+
+TO APPLY, SEND:
+1. Start your reply with the word ""PARTS"" so I know you read this
+2. 2–3 CRMs, dashboards or business systems you've built (links or screenshots)
+3. Your fixed price estimate and timeline for Version 1
+4. How you would connect to inventory software that has no API
+
+Applications without examples of past work will not be considered."
+Senior .NET / Azure Integration Consultant – Hands-On Expert Guidance,Posted 12 hours ago,Сьогодні / Вчора,Hourly,80.0,120.0,Expert,3 to 6 months,Less than 30 hrs/week,United States,59.0,"Oct 26, 2023",З досвідом (до 2026),50+,0,5 hours ago,"React, TypeScript, Blazor, Vite, Python, C#, .NET, EF Core, PowerShell, Bicep, SQL Server / Azure SQL, Redis, Cosmos DB, AWS, Azure, CI/CD, Git, Data Analytics / BI, ERP / CRM, OAuth2 / Entra ID",Backend / API,"Senior .NET / Azure Integration Consultant (Contract)
+
+Department: Business Applications & Data Analytics
+Location: Remote (worldwide)
+Engagement: Hourly contract, about 20 hours per week, initial 3 months with a review
+Start: as soon as possible
+
+ABOUT THE ENGAGEMENT
+
+We run a commerce and order-integration platform on Azure that takes orders from our CPQ, web stores and partner marketplaces and turns them into ERP orders, billing and software licenses. It is a large C# codebase (Azure Functions, Service Bus, EF Core on Azure SQL) written almost entirely by one engineer, with a Blazor operations client and React portals on top. Alongside it runs a smaller Python Azure Functions integration with a cloud marketplace partner (Pax8), using Cosmos DB and Service Bus. Both are live in production, and deployments are currently run by hand.
+
+We are looking for an experienced Azure integration consultant to work alongside our team. Sometimes you will guide us: review the code and setup, recommend approaches and help us make decisions. Sometimes you will get your hands dirty and do the work with us. Our team owns the platform; we want your expertise to help us run it safely and build our own knowledge.
+
+WHERE WE NEED HELP
+
+Build, deploy and monitor
+
+• Help us get the .NET source building from our own repository and run a deployment to our Dev environment.
+
+• Help us list the secrets, managed identities and app settings each service depends on, and advise on key rotation.
+
+• Advise on and help set up Application Insights alerts so production failures reach a monitored group.
+
+• Help turn the hand-run PowerShell deployments into a CI/CD pipeline (build, test, Dev deploy, NuGet package release) in Azure DevOps or GitLab.
+
+• Help get the existing unit, integration and end-to-end test suites running, and fix what fails.
+
+• For the Python marketplace integration: help locate and build the source, document how it is deployed, write a failed-order replay runbook and route its alerts.
+
+Ongoing advice and support
+
+• Help with order-processing issues: failed-order investigation and replay, Service Bus dead-letter handling, idempotency.
+
+• Support the integration with a new CPQ system going live in January.
+
+• Advise on the path for the production .NET environment and its hosting.
+
+• Help write runbooks and coach our team so the knowledge stays in-house.
+
+WHAT YOU BRING
+
+Required
+
+• Senior C# and .NET 8+ experience, including Azure Functions on the isolated worker model (HTTP, Service Bus and timer triggers).
+
+• EF Core and SQL Server / Azure SQL in production.
+
+• Azure Service Bus at scale: sessions, retries, dead-lettering and idempotent processing.
+
+• Application Insights and KQL for diagnosing production issues.
+
+• Key Vault, managed identity, and OAuth2 / Entra ID authentication.
+
+• Bicep and PowerShell, and experience turning manual deployments into a pipeline.
+
+• Automated testing in .NET, and getting an existing test suite running in CI.
+
+• Comfortable reading a large codebase written by someone else.
+
+• Able to explain options and trade-offs clearly in writing, and to coach as well as build.
+
+Strongly preferred
+
+• Python: able to read, fix and deploy Python Azure Functions.
+
+• Azure Cosmos DB.
+
+• The Pax8 Marketplace API, or another cloud marketplace API (Microsoft, AWS or a distributor).
+
+• NetSuite REST, SuiteTalk or SuiteQL, including token-based authentication.
+
+Nice to have
+
+• Subscription billing or ERP order-to-cash integration.
+
+• Private NuGet feeds (Azure Artifacts) and package release from CI.
+
+• Blazor WebAssembly; React, Vite and TypeScript.
+
+• Redis; Azure External ID (B2C).
+
+HOW WE WORK
+
+• This is a consulting engagement. Our internal team keeps ownership of our systems and decisions; we want your expertise to guide us and your hands to help where it counts.
+
+• Fully remote. Our team is spread across Asia-Pacific, Europe and North America, so expect asynchronous work and a few hours a day of overlap with Asia-Pacific or North American business hours.
+
+• You will be given least-privilege access appropriate to the work, under our ISO 27001 and SOC 2 controls.
+
+HOW TO APPLY
+
+Please answer the screening questions and include:
+
+1. A .NET / Azure system someone else built that you advised on or worked in: what state it was in, what you recommended and what you did yourself. Include any Python experience, especially Python Azure Functions.
+
+2. Your availability, time zone and earliest start date.
+
+Foxit is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees."
